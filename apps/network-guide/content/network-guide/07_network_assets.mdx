@@ -16,6 +16,7 @@ description: "出海资产全景盘点：网络、账号、手机号与支付工
 | **MacBook Pro 14"** | 办公/开发/学习 | M5 Pro (12C CPU/18C GPU) | 64GB 统一内存 | 2TB SSD | 主力生产力工具 |
 | **iPhone 16 Pro Max** | 移动访问/安全验证 | A18 Pro 芯片 | - | 512GB | 核心移动终端 |
 | **Redmi Note 12** | 安卓备用/测试 | 骁龙 4 Gen 1 | 8GB | 128GB | Android 环境测试 |
+| **中兴 U30 Pro** | 5G 随身 WiFi（物理网络底座） | 5G 双网 | - | - | 独立 5G 通道，不受公司内网封端口限制 |
 
 ## 2. 核心软件 (Software Stack)
 | 软件/服务名称            | 类型    | 主要功能                  |
@@ -23,9 +24,12 @@ description: "出海资产全景盘点：网络、账号、手机号与支付工
 | **Google Chrome**  | 浏览器   | 全球化办公与学习的基础入口         |
 | **Gmail**          | 电子邮箱  | 核心身份标识 / 接收验证码        |
 | **Google.com**     | 搜索引擎  | 全球资讯搜索与验证             |
-| **Forest**         | 网络代理  | 极简连接服务 (原 MilkCat 迁移) |
+| **Forest**         | 网络代理  | 主力极简连接服务 (原 MilkCat 迁移) |
+| **FlClash / Clash** | 网络代理  | 桌面端备用代理客户端（支持 TUN 与规则分流） |
 | **Shadowrocket**   | 代理工具  | iOS 移动端连接 (小火箭)       |
-| **Gemini**         | AI 助手 | 智能对话与内容创作辅助           |
+| **EnvoyDeck**      | 网络控制  | 自研 macOS 多代理热切换与 Agent 终端网络观测工具 |
+| **GitHub / TG**    | 生态账号  | 开发者代码托管（需 2FA）与海外信息社区 |
+| **主力 AI 工具栈**    | AI 生产力 | Antigravity / ChatGPT / Codex / Gemini / Grok（注：Claude Code 目前未作为主力） |
 
 ## 3. 基础资质与物理资产 (Identity & Physical Assets)
 | 资产类型 | 名称/供应商 | 主要用途 | 维护成本/方式 |
@@ -62,11 +66,11 @@ description: "出海资产全景盘点：网络、账号、手机号与支付工
 
 ---
 
-## 6. 链路优化方案 (初始方案)
-基于 Brett 的分享，当前最佳实践链路如下：
-1.  **基础链路**：Forest 为主 (稳定)，魔戒为辅 (低成本备用)。
-2.  **移动端**：使用自主注册的美区 Apple ID，配合招行全币种卡或礼品卡购买 Shadowrocket。
-3.  **支付突破**：利用 2026 年 Apple Pay 支持国内 Visa 的特性，降低 ChatGPT/Claude 订阅被风控的概率。
+## 6. 链路优化方案 (实战演进版)
+当前老海自用的最佳实践链路如下：
+1. **物理与代理双冗余**：外出或受内网限制时用**中兴 U30 Pro 5G 随身 WiFi**兜底；桌面端以 **Forest ↔ FlClash** 主备热切（魔戒按量备用），配合自研 **EnvoyDeck** 观测出口与 AI Agent 终端稳定性，节点统一选美 / 日 / 新。
+2. **移动端隔离**：使用自主注册的美区 Apple ID（**仅登 App Store，不登 iCloud**），配合美区礼品卡或外币卡下载 Shadowrocket 与海外 AI App；安卓备用机独立承载测试与海外号。
+3. **支付多路兜底**：日常 App 订阅优先美区 Apple 礼品卡内购；网页端 SaaS / API 走港卡、海外卡或合规虚拟卡（国内双币卡仅作备用）。
 
 ## 7. 费用成本核算 (Annual Cost Accounting)
 
